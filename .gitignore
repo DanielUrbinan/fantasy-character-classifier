@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+.env*
+.streamlit/secrets.toml
+Dataset/
+data/
+*.joblib
+*.npz
+*.pkl
+*.pt
+*.safetensors
+.DS_Store
+~$*

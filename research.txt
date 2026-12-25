@@ -1,0 +1,8 @@
+-r requirements.txt
+numpy
+pandas
+openpyxl
+scikit-learn
+jupyterlab
+torchvision
+matplotlib

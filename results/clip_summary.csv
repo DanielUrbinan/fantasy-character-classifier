@@ -1,0 +1,5 @@
+split,version,total,correct,accuracy_pct,macro_f1
+development_all,V1,112,98,87.50,0.8817
+development_all,V2,112,87,77.68,0.7859
+external_exploratory,V1,32,21,65.625,0.6611
+external_exploratory,V2,32,20,62.50,0.6269
